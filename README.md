@@ -34,7 +34,7 @@ I enjoy building applications, exploring data, and solving real-world problems w
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=react" height="60" alt="react logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/laravel.svg" height="60" alt="laravel logo" /> 
+  <img src="https://skillicons.dev/icons?i=laravel" height="60" alt="laravel logo" />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=docker" height="60" alt="docker logo" />
 </div>  
