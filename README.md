@@ -54,10 +54,4 @@ I enjoy building applications, exploring data, and solving real-world problems w
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GeorgiusDamar&layout=compact&theme=tokyonight" alt="Top Languages" />
 </div>  
 
----
 
-## 🐍 Contribution Snake  
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/maurodesouza/maurodesouza/output/snake.svg" alt="Snake animation" />
-</div>
